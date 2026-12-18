@@ -36,3 +36,5 @@ The résumé also supports export-only name, honorific, designation, highest qua
 
 ### Templates and direct PDF
 Five layout presets are available: Academic Classic, Research Scholar, Academic Leadership, Modern Professional and ATS Minimal. These select a suggested document length, appropriate section order and corresponding visual treatment. Download PDF creates a paginated, selectable-text A4 document in the browser, with embedded subset DejaVu fonts and Unicode text mapping; no external service or API key is needed. For unsupported scripts use browser print or Word. The bundled font license is in FONT-LICENSE.txt.
+
+The CV Builder initially opens with a clearly labeled fictional sample profile while the portfolio is a draft. Switch the CV information selector to Portfolio details to use the actual portfolio records instead. Demo details are never copied into the public biography, and all sample exports are labeled as fictional and not for submission.
