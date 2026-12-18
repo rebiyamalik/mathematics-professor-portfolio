@@ -1,1 +1,29 @@
-# mathematics-professor-portfolio
+# Mathematics Professor — Academic Portfolio
+
+A responsive, single-file static academic portfolio draft. All academic records, dates, examples, statistics and identity details are deliberately labeled placeholders, not real claims.
+
+## Preview
+
+Open `index.html` in a browser. For a local development server:
+
+```bash
+python -m http.server 8000
+```
+
+Then open http://localhost:8000 from this directory.
+
+## Updating the professor's details
+
+1. Replace the university, name, portrait, bio, and philosophy in the HTML.
+2. Edit the sample records in the `content` object near the end of `index.html`.
+3. Replace empty statistics with verified figures, as of a specified date.
+4. Replace the portrait slot with her approved photograph.
+5. Add her approved academic CV, lecture resources, publication DOIs, and profile links using real URLs. No links are fabricated.
+6. Ask approval before publishing identifiable student information.
+7. Remove the draft banner and noindex directive only when the professor has approved the completed site.
+
+## Deploy
+
+This is a plain HTML/CSS/JavaScript website without third-party dependencies or API keys. Put `index.html` at the root of a GitHub repository and import that repository into Vercel as a static/Other project. There is no build step.
+
+Interactive features: animated mathematical wireframe, surface selection, rotation controls, publication filtering, academic-level course tabs, supervision status filtering, mobile navigation, theme switching and accessible dialogs.
