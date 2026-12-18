@@ -34,6 +34,13 @@
  body.printing-cv #cv .cv-section h2{break-after:avoid}
  body.printing-cv #cv .cv-entry{break-inside:avoid}
 }
+/* Template-specific document treatments (same model and ordering as PDF). */
+.cv-paper .cv-doc-header{margin-bottom:13px;padding-bottom:10px}.cv-paper[data-template="academic"] .cv-doc-header{border-bottom:2px solid #183b51}
+.cv-paper[data-template="research"] .cv-doc-header{background:#174d57;color:white;padding:18px 20px;margin-bottom:16px}.cv-paper[data-template="research"] .cv-doc-header *{color:white}.cv-paper[data-template="research"] .cv-section h2{background:#e9f1f0;border:0;padding:7px 9px;color:#174d57}.cv-paper[data-template="research"] .cv-doc-header .cv-contact{color:#e4eeee}
+.cv-paper[data-template="leadership"] .cv-doc-header{text-align:center;border-bottom:2px solid #263b54}.cv-paper[data-template="leadership"] .cv-name{letter-spacing:.01em}.cv-paper[data-template="leadership"] .cv-section h2{color:#263b54}
+.cv-paper[data-template="professional"] .cv-doc-header{border-left:4px solid #176966;padding-left:15px}.cv-paper[data-template="professional"] .cv-section h2{border:0;border-left:3px solid #176966;padding-left:9px;color:#176966}.cv-paper[data-template="professional"] .cv-role{color:#176966}
+.cv-paper[data-template="ats"] .cv-doc-header{padding-bottom:2px}.cv-paper[data-template="ats"] .cv-name,.cv-paper[data-template="ats"] .cv-role,.cv-paper[data-template="ats"] .cv-qualification,.cv-paper[data-template="ats"] .cv-doc-label,.cv-paper[data-template="ats"] .cv-contact,.cv-paper[data-template="ats"] .cv-entry p{color:#171717}.cv-paper[data-template="ats"] .cv-section h2{color:#171717;border:0;text-transform:uppercase}.cv-paper[data-template="ats"] .cv-section{margin-top:13px}
+@media print{body.printing-cv .cv-paper{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
@@ -56,6 +63,7 @@
 <div class="cv-layout reveal">
 <aside class="cv-editor" aria-label="Document customization">
 <h3>Customize document</h3>
+<label class="control-label" for="cvTemplate">Choose a CV template</label><select class="field" id="cvTemplate"><option value="academic">Academic Classic</option><option value="research">Research Scholar</option><option value="leadership">Academic Leadership</option><option value="professional">Modern Professional</option><option value="ats">ATS Minimal</option></select><p class="caption-muted" id="cvTemplatePurpose" aria-live="polite"></p>
 <label class="control-label" for="cvFormat">Document format</label>
 <select class="field" id="cvFormat"><option value="academic">Academic CV (full)</option><option value="resume">Résumé (concise)</option></select>
 <details class="cv-personal-fields"><summary>Name, title, degree &amp; personal details</summary>
@@ -74,11 +82,11 @@
 </details>
 <label class="control-label" for="cvTarget">Target role (optional)</label><input id="cvTarget" class="field" type="text" maxlength="120" placeholder="e.g. Professor of Mathematics">
 <label class="control-label" for="cvSummary">Profile summary</label><textarea class="field" id="cvSummary" rows="5" maxlength="1800" placeholder="Customize your summary for this application"></textarea>
-<div class="cv-action-row"><button class="button primary" id="cvPdf">Print / Save PDF ↗</button><button class="button ghost" id="cvWord">Download Word (.docx)</button><button class="button ghost" id="cvText">Download plain text (.txt)</button></div>
+<div class="cv-action-row"><button class="button primary" id="cvPdf">Download PDF (.pdf) ↓</button><button class="button ghost" id="cvWord">Download Word (.docx)</button><button class="button ghost" id="cvText">Download plain text (.txt)</button><button class="button ghost" id="cvPrint">Print / Save browser PDF</button></div>
 <p id="cvOutputMsg" class="cv-output-msg" role="status" aria-live="polite"></p>
 <fieldset><legend>Include sections</legend><div class="cv-checklist" id="cvSections"></div></fieldset>
 <button class="reset" id="cvReset">Reset to portfolio defaults</button>
-<p class="caption-muted">PDF uses your browser's Save as PDF option. Changes in this panel affect only the exported document, not the website.</p>
+<p class="caption-muted">Direct PDF downloads a text-based A4 document. Browser print is an alternative. Your changes apply only to the exported file.</p>
 </aside>
 <div class="cv-preview-wrap">
 <div class="cv-preview-bar"><span>Document preview</span><span id="cvPreviewType">Academic CV · A4</span></div>
@@ -89,6 +97,9 @@
 </main>
 <footer><div class="wrap"><div><div class="footer-name" data-profile="displayName">Prof. Dr. [Full Name]</div><div>Academic portfolio · draft for review</div></div><a href="#home">Back to top ↑</a></div></footer>
 <dialog class="modal" id="modal"><button class="modal-close" id="closeModal" aria-label="Close dialog">×</button><div id="modalContent"></div></dialog>
+<script src="cv-font-regular.js"></script>
+<script src="cv-font-bold.js"></script>
+<script src="cv-pdf.js"></script>
 <script>
 /* Draft content: replace the sample records here with professor-approved details.
    No sample publication, academic title, metric, student name or research area is a factual claim. */
@@ -171,7 +182,7 @@ const cvDefinitions=[
  {id:"resources",label:"Academic resources",resume:false},
  {id:"profiles",label:"Academic profile links",resume:false}
 ];
-const cvFormat=$("cvFormat"),cvTarget=$("cvTarget"),cvSummary=$("cvSummary"),cvSections=$("cvSections"),cvPaper=$("cvPaper");
+const cvTemplate=$("cvTemplate"),cvFormat=$("cvFormat"),cvTarget=$("cvTarget"),cvSummary=$("cvSummary"),cvSections=$("cvSections"),cvPaper=$("cvPaper");
 const personalFields={cvHonorific:"honorific",cvName:"name",cvDesignation:"title",cvDegree:"highestDegree",cvSpecialization:"specialization",cvLocation:"location",cvPhone:"professionalPhone"};
 const cvMarital=$("cvMarital"),cvIncludeMarital=$("cvIncludeMarital");
 let cvModel=null;
@@ -212,20 +223,23 @@ function buildCv(){
  add("impact","Academic and research impact",stats.length?[entry("",stats.map(x=>x.label+": "+x.value).join("\n"))]:[]);
  add("resources","Academic resources",data.resources.map(x=>entry(x.title,x.desc,"",x.url)));
  add("profiles","Academic profiles",P.links.map(x=>entry(x.name,safeUrl(x.url)?"":"[Profile link to be added]","",x.url)));
+ const layout=window.CV_TEMPLATES[cvTemplate.value];if(layout?.order?.length){const priority=new Map(layout.order.map((h,i)=>[h,i]));sections.sort((a,b)=>(priority.get(a.heading)??99)-(priority.get(b.heading)??99))}
  if(cvIncludeMarital.checked&&cvMarital.value&&cvMarital.value!=="Prefer not to disclose")sections.unshift({heading:"Personal details",entries:[entry("Marital status",cvMarital.value)]});
  return {name:fullName||uiProfile.displayName,role:clean($("cvDesignation").value)||P.title,headline:targets,qualification,contact,kind:resume?"Professional résumé":"Academic curriculum vitae",draft:P.isDraft,sections};
 }
-function renderCv(){cvModel=buildCv();const m=cvModel;$("cvPreviewType").textContent=(cvFormat.value==="resume"?"Résumé":"Academic CV")+" · A4";
- cvPaper.innerHTML=`<div class="cv-doc-label">${esc(m.kind)}</div><h1 class="cv-name">${esc(m.name)}</h1><div class="cv-role">${esc(m.role)}${m.headline?" · Target: "+esc(m.headline):""}</div>${m.qualification?`<div class="cv-qualification">${esc(m.qualification)}</div>`:""}<div class="cv-contact">${m.contact.map(esc).join(" · ")}</div>${m.draft?'<div class="cv-paper-draft">DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.</div>':""}${m.sections.map(s=>`<section class="cv-section"><h2>${esc(s.heading)}</h2>${s.entries.map(e=>`<div class="cv-entry">${e.title?`<h3>${esc(e.title)}</h3>`:""}${e.body?`<p>${esc(e.body)}</p>`:""}${e.detail?`<p class="cv-detail">${esc(e.detail)}</p>`:""}${e.url?`<p class="cv-detail"><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.url)}</a></p>`:""}</div>`).join("")}</section>`).join("")}`;
+function renderCv(){cvModel=buildCv();const m=cvModel,layout=window.CV_TEMPLATES[cvTemplate.value];cvPaper.dataset.template=cvTemplate.value;$("cvTemplatePurpose").textContent=layout.purpose;$("cvPreviewType").textContent=layout.name+" · A4";
+ cvPaper.innerHTML=`<header class="cv-doc-header"><div class="cv-doc-label">${esc(m.kind)}</div><h1 class="cv-name">${esc(m.name)}</h1><div class="cv-role">${esc(m.role)}${m.headline?" · Target: "+esc(m.headline):""}</div>${m.qualification?`<div class="cv-qualification">${esc(m.qualification)}</div>`:""}<div class="cv-contact">${m.contact.map(esc).join(" · ")}</div></header>${m.draft?'<div class="cv-paper-draft">DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.</div>':""}${m.sections.map(s=>`<section class="cv-section"><h2>${esc(s.heading)}</h2>${s.entries.map(e=>`<div class="cv-entry">${e.title?`<h3>${esc(e.title)}</h3>`:""}${e.body?`<p>${esc(e.body)}</p>`:""}${e.detail?`<p class="cv-detail">${esc(e.detail)}</p>`:""}${e.url?`<p class="cv-detail"><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.url)}</a></p>`:""}</div>`).join("")}</section>`).join("")}`;
 }
-function resetCv(){cvFormat.value="academic";cvTarget.value="";cvSummary.value=P.summary;Object.entries(personalFields).forEach(([id,key])=>$(id).value=P[key]||"");cvMarital.value="";cvIncludeMarital.checked=false;defaultCvSections();renderCv()}
+function resetCv(){cvTemplate.value="academic";cvFormat.value="academic";cvTarget.value="";cvSummary.value=P.summary;Object.entries(personalFields).forEach(([id,key])=>$(id).value=P[key]||"");cvMarital.value="";cvIncludeMarital.checked=false;defaultCvSections();renderCv()}
+cvTemplate.addEventListener("change",()=>{const recommended=window.CV_TEMPLATES[cvTemplate.value].recommended;if(cvFormat.value!==recommended){cvFormat.value=recommended;defaultCvSections()}renderCv()});
 cvFormat.addEventListener("change",()=>{defaultCvSections();cvIncludeMarital.checked=cvFormat.value==="resume"&&!!cvMarital.value&&cvMarital.value!=="Prefer not to disclose";renderCv()});
 Object.keys(personalFields).forEach(id=>$(id).addEventListener("input",renderCv));
 cvMarital.addEventListener("change",()=>{cvIncludeMarital.checked=!!cvMarital.value&&cvMarital.value!=="Prefer not to disclose";renderCv()});cvIncludeMarital.addEventListener("change",renderCv);
 cvTarget.addEventListener("input",renderCv);cvSummary.addEventListener("input",renderCv);cvSections.addEventListener("change",renderCv);$("cvReset").onclick=()=>{resetCv();$("cvOutputMsg").textContent="Portfolio defaults restored."};resetCv();
-function fileBase(){const n=(clean($("cvName").value)||P.name).replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"");return (P.isDraft?"Draft-":"")+(P.isDraft?"Mathematics-Professor":n||"Academic-Profile")+"-"+(cvFormat.value==="resume"?"Resume":"Academic-CV")}
+function fileBase(){const n=(clean($("cvName").value)||P.name).replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"");return (P.isDraft?"Draft-":"")+(P.isDraft?"Mathematics-Professor":n||"Academic-Profile")+"-"+(cvFormat.value==="resume"?"Resume":"Academic-CV")+"-"+cvTemplate.value}
 function downloadDocument(blob,extension){const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=fileBase()+"."+extension;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000)}
-$("cvPdf").onclick=()=>{renderCv();document.body.classList.add("printing-cv");$("cvOutputMsg").textContent="Choose Save as PDF in the print dialog.";window.print()};
+$("cvPdf").onclick=()=>{renderCv();try{const result=window.buildCvPdf(cvModel,cvTemplate.value);if(result.missing.length){$("cvOutputMsg").textContent="Some characters are unavailable in the embedded PDF fonts. Use Print / Save browser PDF or Word to preserve their appearance.";return}downloadDocument(result.blob,"pdf");$("cvOutputMsg").textContent="PDF downloaded ("+result.pages+" "+(result.pages===1?"page":"pages")+")."}catch(error){console.error("PDF generation failed",error);$("cvOutputMsg").textContent="Direct PDF couldn't be generated. Use Print / Save browser PDF instead."}};
+$("cvPrint").onclick=()=>{renderCv();document.body.classList.add("printing-cv");$("cvOutputMsg").textContent="Choose Save as PDF in the print dialog.";window.print()};
 window.addEventListener("afterprint",()=>document.body.classList.remove("printing-cv"));
 function plainText(m){return [m.kind.toUpperCase(),m.name,joinParts(m.role,m.headline?"Target: "+m.headline:""),m.qualification||"",m.contact.join(" | "),m.draft?"DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.":"",...m.sections.flatMap(s=>["",s.heading.toUpperCase(),...s.entries.flatMap(e=>[e.title,e.body,e.detail,e.url,""])])].filter((x,i,a)=>x!==""||a[i-1]!=="").join("\n")}
 $("cvText").onclick=()=>{renderCv();downloadDocument(new Blob([plainText(cvModel)],{type:"text/plain;charset=utf-8"}),"txt");$("cvOutputMsg").textContent="Plain-text document downloaded."};
@@ -247,13 +261,14 @@ function zipStore(files){
 }
 const xmlEscape=v=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 function docx(m){
+ const accent=(window.CV_TEMPLATES[cvTemplate.value].accent.slice(1)).toUpperCase(),centered=window.CV_TEMPLATES[cvTemplate.value].header==="center"?'<w:jc w:val="center"/>':"";
  const x='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',ns='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
  const para=(text,style="Normal")=>!text?"":`<w:p><w:pPr><w:pStyle w:val="${style}"/></w:pPr><w:r>${String(text).split("\n").map((line,i)=>`${i?"<w:br/>":""}<w:t xml:space="preserve">${xmlEscape(line)}</w:t>`).join("")}</w:r></w:p>`;
  const contents=[para(m.kind.toUpperCase(),"DocLabel"),para(m.name,"Title"),para(joinParts(m.role,m.headline?"Target: "+m.headline:""),"Subtitle"),para(m.qualification||"","Qualification"),para(m.contact.join(" | "),"Contact"),m.draft?para("DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.","Draft"):"",...m.sections.flatMap(s=>[para(s.heading.toUpperCase(),"Heading1"),...s.entries.flatMap(e=>[para(e.title,"Entry"),para(e.body),para(e.detail,"Detail"),para(e.url,"Detail")])])].join("");
  const style=(id,name,ppr="",rpr="",base="Normal")=>`<w:style w:type="paragraph" w:styleId="${id}"${id==="Normal"?' w:default="1"':""}><w:name w:val="${name}"/>${id!=="Normal"?`<w:basedOn w:val="${base}"/>`:""}<w:pPr>${ppr}</w:pPr><w:rPr>${rpr}</w:rPr></w:style>`;
  const font='<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="Arial" w:cs="Arial"/>';
  const normal=style("Normal","Normal",'<w:spacing w:after="95" w:line="276" w:lineRule="auto"/>',font+'<w:sz w:val="21"/><w:color w:val="17242D"/>');
- const styles=[normal,style("DocLabel","Document Label",'<w:spacing w:after="95"/><w:keepNext/>','<w:sz w:val="18"/><w:b/><w:color w:val="52646C"/>'),style("Title","Title",'<w:spacing w:after="80"/><w:keepNext/>','<w:sz w:val="48"/><w:b/>'),style("Subtitle","Subtitle",'<w:spacing w:after="70"/><w:keepNext/>','<w:sz w:val="25"/><w:b/><w:color w:val="39535E"/>'),style("Qualification","Highest Qualification",'<w:spacing w:after="95"/><w:keepNext/>','<w:sz w:val="20"/><w:b/><w:color w:val="39535E"/>'),style("Contact","Contact",'<w:spacing w:after="180"/>','<w:sz w:val="18"/><w:color w:val="40505B"/>'),style("Draft","Draft notice",'<w:spacing w:after="180"/>','<w:sz w:val="18"/><w:b/><w:color w:val="79551D"/>'),style("Heading1","Heading 1",'<w:keepNext/><w:keepLines/><w:pBdr><w:bottom w:val="single" w:sz="4" w:color="566E78" w:space="3"/></w:pBdr><w:spacing w:before="260" w:after="120"/><w:outlineLvl w:val="0"/>','<w:sz w:val="22"/><w:b/><w:color w:val="203B48"/>'),style("Entry","Entry title",'<w:keepNext/><w:spacing w:before="70" w:after="30"/>','<w:b/><w:sz w:val="21"/>'),style("Detail","Entry detail",'<w:spacing w:after="100"/>','<w:sz w:val="18"/><w:color w:val="40505B"/>')].join("");
+ const styles=[normal,style("DocLabel","Document Label",'<w:spacing w:after="95"/><w:keepNext/>','<w:sz w:val="18"/><w:b/><w:color w:val="52646C"/>'),style("Title","Title",'<w:spacing w:after="80"/><w:keepNext/>'+centered,'<w:sz w:val="48"/><w:b/>'),style("Subtitle","Subtitle",'<w:spacing w:after="70"/><w:keepNext/>'+centered,'<w:sz w:val="25"/><w:b/><w:color w:val="39535E"/>'),style("Qualification","Highest Qualification",'<w:spacing w:after="95"/><w:keepNext/>','<w:sz w:val="20"/><w:b/><w:color w:val="39535E"/>'),style("Contact","Contact",'<w:spacing w:after="180"/>','<w:sz w:val="18"/><w:color w:val="40505B"/>'),style("Draft","Draft notice",'<w:spacing w:after="180"/>','<w:sz w:val="18"/><w:b/><w:color w:val="79551D"/>'),style("Heading1","Heading 1",'<w:keepNext/><w:keepLines/><w:pBdr><w:bottom w:val="single" w:sz="4" w:color="566E78" w:space="3"/></w:pBdr><w:spacing w:before="260" w:after="120"/><w:outlineLvl w:val="0"/>','<w:sz w:val="22"/><w:b/><w:color w:val="'+accent+'"/>'),style("Entry","Entry title",'<w:keepNext/><w:spacing w:before="70" w:after="30"/>','<w:b/><w:sz w:val="21"/>'),style("Detail","Entry detail",'<w:spacing w:after="100"/>','<w:sz w:val="18"/><w:color w:val="40505B"/>')].join("");
  return zipStore({
   "[Content_Types].xml":x+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>',
   "_rels/.rels":x+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
