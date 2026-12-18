@@ -31,3 +31,5 @@ Interactive features: animated mathematical wireframe, surface selection, rotati
 ## CV & résumé generator
 
 From **CV Builder**, select the academic CV or concise résumé, tailor the target role and summary, and choose which sections to include. The preview automatically uses the portfolio's current data. Export using browser Print / Save PDF, or direct downloads of editable Word (.docx) or plain text (.txt). The Word file is a valid OOXML document created locally in the browser without dependencies. Edits in the builder do not change the public portfolio. Keep the draft notices until all credentials are verified.
+
+The résumé also supports export-only name, honorific, designation, highest qualification, specialization, location and professional phone. Academic education records are structured separately from appointments in the shared timeline. Marital status is optional, empty by default, and must be selected manually for a private export. Do not store or publish a permanent value in the public profile without the person's permission.
