@@ -42,7 +42,7 @@ function buildPdf(model,templateId){
  if(t.header==="accent")rect(M,y+7,3,hh+12,accent);
  for(let i=0;i<hdr.length;i++){let x=hdr[i];block(x.v,{size:x.size,font:x.font,color:i===0?(t.header==="band"?headerMuted:accent):i===1?headerColor:i===2?headerColor:headerMuted,align:headerAlign,x:headerX,width:headerWidth,leading:x.size*1.32,gap:x.g})}
  if(t.header==="rule"||t.header==="center"){line(M,y+3,W-M,accent,1.4);y-=9}else y-=8;
- if(model.draft){need(24);rect(M,y+11,CW,21,"0.98 0.94 0.85");text(M+8,y-1,"DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.",8,"F2","0.43 0.29 0.11");y-=29}
+ if(model.draft){need(24);rect(M,y+11,CW,21,"0.98 0.94 0.85");text(M+8,y-1,model.draftNotice||"DRAFT — PLACEHOLDER DETAILS. NOT FOR SUBMISSION.",8,"F2","0.43 0.29 0.11");y-=29}
  function sectionHeading(heading){const s=heading.toUpperCase(),size=10.4;need(44);y-=8;
   if(t.section==="band"){rect(M,y+11,CW,19,pale);text(M+6,y-1,s,size,"F2",accent);y-=25}
   else{if(t.section==="bar"){rect(M,y+9,3,14,accent);text(M+9,y,s,size,"F2",accent)}else text(M,y,s,size,"F2",accent);y-=5;if(t.section==="rule"){line(M,y,W-M,accent,.65);y-=12}else y-=11}
