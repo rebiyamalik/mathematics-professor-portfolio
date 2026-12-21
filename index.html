@@ -42,29 +42,31 @@
 .cv-paper[data-template="ats"] .cv-doc-header{padding-bottom:2px}.cv-paper[data-template="ats"] .cv-name,.cv-paper[data-template="ats"] .cv-role,.cv-paper[data-template="ats"] .cv-qualification,.cv-paper[data-template="ats"] .cv-doc-label,.cv-paper[data-template="ats"] .cv-contact,.cv-paper[data-template="ats"] .cv-entry p{color:#171717}.cv-paper[data-template="ats"] .cv-section h2{color:#171717;border:0;text-transform:uppercase}.cv-paper[data-template="ats"] .cv-section{margin-top:13px}
 @media print{body.printing-cv .cv-paper{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .official-portrait{display:block;width:43%;height:62%;padding:0;overflow:hidden;background:#173845;border:1px solid rgba(255,255,255,.6);box-shadow:0 15px 30px #03172166}.official-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}.official-portrait span{padding:1rem;display:grid;place-items:center;height:100%}.official-portrait img[hidden],.official-portrait span[hidden]{display:none}.contact-details a{overflow-wrap:anywhere;color:var(--ink)}.contact-details a:hover,.pub-end a:hover,footer a:hover{text-decoration:underline}.resource-row>a{justify-self:start}.timeline{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:850px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.official-portrait{width:41%;height:61%;right:23px;bottom:24px}.resource-row>a{grid-column:2}}
+
+.publication-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:15px 19px;margin:15px 0;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--gold)}.publication-status strong{color:var(--ink);font-size:.93rem}.publication-status span{font-size:.82rem;color:var(--muted)}.supervision-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.supervision-total{min-height:175px}.supervision-total header{gap:10px;flex-wrap:wrap}.supervision-number{display:block;font-family:var(--serif);font-size:3.6rem;font-weight:400;color:var(--gold);line-height:1.15;margin:21px 0 4px}.supervision-total p{font-size:.85rem}.wide-events{grid-column:1/-1}.wide-events .credential-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}.milestone .year{white-space:normal}.stat strong{white-space:nowrap}.stat:nth-child(4) strong{font-size:clamp(1.8rem,3vw,3rem)}@media(max-width:800px){.supervision-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.supervision-grid{grid-template-columns:1fr}.wide-events .credential-list{grid-template-columns:1fr}.supervision-total{min-height:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="draft-banner">Academic portfolio · based on official BZU records · faculty review pending</div>
+<div class="draft-banner">Academic portfolio · Updated academic CV · December 2026</div>
 <header class="nav"><div class="nav-inner"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">∑</span><span><b>Dr. Safia Mirza</b><small>Academic Portfolio</small></span></a><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#supervision">Supervision</a><a href="#lab">Math Lab</a><a href="#academic">Academic Service</a><a href="#resources">Resources</a><a href="#cv">CV Builder</a><a href="#contact">Contact</a></nav><div class="header-actions"><button class="circle-btn" id="theme" title="Toggle light and dark theme" aria-label="Toggle light and dark theme">◐</button><button class="circle-btn menu-btn" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></div></header>
 <main id="main">
-<section id="home" class="hero"><div class="wrap"><div class="hero-grid"><div class="hero-copy"><div class="eyebrow" data-profile="affiliation">Center for Advanced Studies in Pure and Applied Mathematics (CASPAM) · Bahauddin Zakariya University, Multan</div><h1><span data-profile="honorific">Dr.</span><em data-profile="name">Safia Mirza</em></h1><div class="hero-deck" data-profile="subtitle">Assistant Professor of Mathematics · CASPAM</div><p data-profile="summary">Mathematics educator and researcher with over two decades of university teaching experience, specializing in differential equations, dynamical systems, time scale theory and mathematical applications. Experienced in undergraduate and postgraduate education, research supervision and academic service.</p><div class="hero-actions"><a class="button primary" href="#research">Explore research →</a><a class="button ghost" href="#publications">View publications</a><a class="button ghost" id="cvButton" href="#cv">Create CV / résumé ↗</a></div></div><div class="hero-profile"><span class="math-caption">Mathematics in motion</span><canvas id="heroCanvas" aria-label="Animated mathematical wireframe surface" role="img"></canvas><div class="formula">z = sin(x) cos(y)</div><div class="photo-slot official-portrait"><img src="https://profiles.bzu.edu.pk/uploads/images/692ffd8b4aaf6.jpeg" alt="Dr. Safia Mirza — official BZU faculty portrait" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Official faculty portrait unavailable</span></div></div></div><span class="hero-note">Mathematical surface animation · portrait from the BZU faculty profile</span></div></section>
-<div class="wrap"><div class="stats reveal" aria-label="Official academic record highlights"><div class="stat"><strong data-stat="0">—</strong><span>Years of academic experience</span></div><div class="stat"><strong data-stat="1">—</strong><span>Research publications</span></div><div class="stat"><strong data-stat="2">—</strong><span>Supervision records</span></div><div class="stat"><strong data-stat="3">—</strong><span>Research projects</span></div></div></div>
-<section class="section" id="about"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Biography</div><h2>Academic journey</h2></div><p>Education, career progression and a commitment to advancing mathematics through teaching and original research.</p></div><div class="two-column reveal"><div class="about-text"><h3>A career dedicated to mathematics.</h3><p data-profile="biography">Dr. Safia Mirza earned her Ph.D. in Mathematics from Bahauddin Zakariya University in 2020. She began her university teaching career in 2005 at Federal Urdu University of Arts, Sciences and Technology, Karachi, and joined BZU in 2008. She has served as Assistant Professor at CASPAM since October 2021.</p><p data-profile="teachingPhilosophy">Her documented academic work includes teaching mathematics through the M.Sc. level, supervising undergraduate and M.Phil. research, and contributing to faculty development and student support.</p></div><div class="quote-panel"><span class="large-symbol" aria-hidden="true">∫</span><blockquote data-profile="philosophyQuote">Differential equations, dynamic systems and the mathematics of continuous and discrete time.</blockquote><small>Research focus</small></div></div><div class="timeline reveal" id="timeline"></div></div></section>
+<section id="home" class="hero"><div class="wrap"><div class="hero-grid"><div class="hero-copy"><div class="eyebrow" data-profile="affiliation">Center for Advanced Studies in Pure and Applied Mathematics (CASPAM) · Bahauddin Zakariya University, Multan</div><h1><span data-profile="honorific">Dr.</span><em data-profile="name">Safia Mirza</em></h1><div class="hero-deck" data-profile="subtitle">Assistant Professor of Mathematics · CASPAM</div><p data-profile="summary">Mathematics researcher and university educator with more than 20 years of academic experience. Her core research focuses on differential equations, dynamical systems and time scale theory, with interdisciplinary applications and mathematical methods for science and engineering.</p><div class="hero-actions"><a class="button primary" href="#research">Explore research →</a><a class="button ghost" href="#publications">View publications</a><a class="button ghost" id="cvButton" href="#cv">Create CV / résumé ↗</a></div></div><div class="hero-profile"><span class="math-caption">Mathematics in motion</span><canvas id="heroCanvas" aria-label="Animated mathematical wireframe surface" role="img"></canvas><div class="formula">z = sin(x) cos(y)</div><div class="photo-slot official-portrait"><img src="https://profiles.bzu.edu.pk/uploads/images/692ffd8b4aaf6.jpeg" alt="Dr. Safia Mirza — official BZU faculty portrait" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Official faculty portrait unavailable</span></div></div></div><span class="hero-note">Mathematical surface animation · portrait from the BZU faculty profile</span></div></section>
+<div class="wrap"><div class="stats reveal" aria-label="Official academic record highlights"><div class="stat"><strong data-stat="0">20+</strong><span>Years of university experience</span></div><div class="stat"><strong data-stat="1">11</strong><span>Published research works</span></div><div class="stat"><strong data-stat="2">~70</strong><span>Completed BS / M.Sc. projects</span></div><div class="stat"><strong data-stat="3">9 / 7</strong><span>Completed / ongoing M.Phil. theses</span></div></div></div>
+<section class="section" id="about"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Biography</div><h2>Academic journey</h2></div><p>Education, career progression and a commitment to advancing mathematics through teaching and original research.</p></div><div class="two-column reveal"><div class="about-text"><h3>A career dedicated to mathematics.</h3><p data-profile="biography">Dr. Safia Mirza earned her Ph.D. in Mathematics from Bahauddin Zakariya University in 2020. She began her university teaching career at Federal Urdu University of Arts, Sciences and Technology, Karachi, in February 2005 and joined BZU in January 2008. She has served as Assistant Professor of Mathematics at CASPAM since 28 October 2021.</p><p data-profile="teachingPhilosophy">Her updated CV records approximately 70 completed M.Sc./BS projects, nine completed M.Phil. theses and seven ongoing M.Phil. theses. Her academic service includes student advising, discipline, talent development and the regional mathematics olympiad.</p></div><div class="quote-panel"><span class="large-symbol" aria-hidden="true">∫</span><blockquote data-profile="philosophyQuote">Connecting differential equations, dynamic systems and time scale theory with interdisciplinary research, science and engineering.</blockquote><small>Research focus</small></div></div><div class="timeline reveal" id="timeline"></div></div></section>
 <section class="section" id="research"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Research interests</div><h2>Exploring the discipline</h2></div><p>Research interests and published work listed in the official university records.</p></div><div class="card-grid reveal" id="researchGrid"></div></div></section>
-<section class="section" id="publications"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Scholarship</div><h2>Research publications</h2></div><p>Nine journal articles and two conference presentations from the official BZU profile, searchable by year, type and topic.</p></div><div class="controls reveal"><input class="field search" id="pubSearch" type="search" placeholder="Search title, author, journal or topic" aria-label="Search publications"><select class="field" id="pubYear" aria-label="Filter publications by year"><option value="all">All years</option></select><select class="field" id="pubType" aria-label="Filter publications by type"><option value="all">All types</option><option>Journal article</option><option>Conference presentation</option></select><button class="button ghost" id="clearFilter">Clear</button></div><div class="caption-muted" id="pubCount" aria-live="polite"></div><div id="pubList" class="reveal"></div></div></section>
-<section class="section" id="teaching"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Teaching</div><h2>Learning mathematics</h2></div><p>Years of university teaching through M.Sc. level and documented M.Phil. research mentorship.</p></div><div class="tabs reveal" role="tablist" aria-label="Teaching level" id="courseTabs"><button class="tab" role="tab" aria-selected="true" data-level="BS">Undergraduate / BS</button><button class="tab" role="tab" aria-selected="false" data-level="MSc" tabindex="-1">M.Sc.</button><button class="tab" role="tab" aria-selected="false" data-level="MPhil" tabindex="-1">M.Phil.</button></div><div class="teaching-list reveal" id="courseList" role="tabpanel" aria-label="Undergraduate teaching"></div><p class="caption-muted">Individual course names and doctoral teaching assignments are not listed in the official public records.</p></div></section>
-<section class="section" id="supervision"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Research mentoring</div><h2>Research supervision</h2></div><p>27 completed undergraduate and M.Phil. research records listed by BZU (17 BS and 10 M.Phil.).</p></div><div class="controls reveal"><label for="studentStatus" class="caption-muted">Research status</label><select class="field" id="studentStatus"><option value="all">All records</option><option>Ongoing</option><option>Completed</option></select></div><div class="supervision-grid reveal" id="supervisionGrid"></div><p class="caption-muted">Topics and years are drawn from the university profile; student names are omitted.</p></div></section>
+<section class="section" id="publications"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Scholarship</div><h2>Research publications</h2></div><p>Ten journal articles and one conference paper from the updated CV, searchable by year, type and topic.</p></div><div class="controls reveal"><input class="field search" id="pubSearch" type="search" placeholder="Search title, author, journal or topic" aria-label="Search publications"><select class="field" id="pubYear" aria-label="Filter publications by year"><option value="all">All years</option></select><select class="field" id="pubType" aria-label="Filter publications by type"><option value="all">All types</option><option>Journal article</option><option>Conference paper</option></select><button class="button ghost" id="clearFilter">Clear</button></div><div class="publication-status reveal"><strong>4 additional manuscripts submitted</strong><span>Not counted among the 11 published research works.</span></div><div class="caption-muted" id="pubCount" aria-live="polite"></div><div id="pubList" class="reveal"></div></div></section>
+<section class="section" id="teaching"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Teaching</div><h2>Learning mathematics</h2></div><p>University teaching and research supervision at BS, M.Sc. and M.Phil. levels.</p></div><div class="tabs reveal" role="tablist" aria-label="Teaching level" id="courseTabs"><button class="tab" role="tab" aria-selected="true" data-level="BS">Undergraduate / BS</button><button class="tab" role="tab" aria-selected="false" data-level="MSc" tabindex="-1">M.Sc.</button><button class="tab" role="tab" aria-selected="false" data-level="MPhil" tabindex="-1">M.Phil.</button></div><div class="teaching-list reveal" id="courseList" role="tabpanel" aria-label="Undergraduate teaching"></div><p class="caption-muted">The updated CV does not list individual courses or Ph.D. teaching assignments.</p></div></section>
+<section class="section" id="supervision"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Research mentoring</div><h2>Research supervision</h2></div><p>Supervision totals as reported in the updated CV.</p></div><div class="controls reveal"><label for="studentStatus" class="caption-muted">Research status</label><select class="field" id="studentStatus"><option value="all">All records</option><option>Ongoing</option><option>Completed</option></select></div><div class="supervision-grid reveal" id="supervisionGrid"></div><p class="caption-muted">The BS/M.Sc. total is approximate and combined across both programs. No individual student records are published.</p></div></section>
 <section class="section" id="lab"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Interactive mathematics</div><h2>See mathematics unfold</h2></div><p>Experiment with mathematical surfaces in three dimensions. Change the function and rotation to explore its geometry.</p></div><div class="lab reveal"><div class="lab-plot"><canvas id="labCanvas" role="img" aria-label="Interactive plot of a mathematical surface"></canvas><span class="plot-key">x, y ∈ [−3, 3] · wireframe visualization</span></div><div class="lab-controls"><h3>Surface explorer</h3><p>A small, interactive mathematics demonstration. This can be adapted to her actual teaching or research discipline.</p><label for="surface">Mathematical surface</label><select id="surface" class="field"><option value="wave">Trigonometric wave</option><option value="saddle">Hyperbolic paraboloid</option><option value="bowl">Elliptic paraboloid</option><option value="gaussian">Gaussian surface</option></select><label for="rotation">Rotation · <output id="angleText">35°</output></label><input type="range" id="rotation" min="0" max="360" value="35"><div class="formula-box" id="surfaceFormula">z = sin(x) cos(y)</div><button class="button" id="autoRotate" aria-pressed="false">▶ Auto-rotate</button></div></div></div></section>
 <section class="section" id="academic"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Academic contributions</div><h2>Beyond the classroom</h2></div><p>Recognition, professional activity, research funding and contributions to the wider academic community.</p></div><div class="academic-grid reveal" id="academicGrid"></div></div></section>
-<section class="section" id="resources"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Resources</div><h2>For students & researchers</h2></div><p>Official university documents and academic links.</p></div><div class="resource-list reveal" id="resourceList"></div></div></section>
+<section class="section" id="resources"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Resources</div><h2>For students & researchers</h2></div><p>Academic resources and the updated CV generator.</p></div><div class="resource-list reveal" id="resourceList"></div></div></section>
 <section class="section" id="cv"><div class="wrap">
 <div class="section-top reveal"><div><div class="eyebrow">CV &amp; résumé</div><h2>Build your academic profile</h2></div><p>Create a clean, professional document directly from the portfolio. Choose a comprehensive academic CV or a concise, role-focused résumé, then export it for your next application.</p></div>
 <div class="cv-layout reveal">
 <aside class="cv-editor" aria-label="Document customization">
 <h3>Customize document</h3>
-<label class="control-label" for="cvSource">CV information</label><select class="field" id="cvSource"><option value="portfolio">Dr. Safia Mirza — official profile</option></select><p class="caption-muted" id="cvSourceHint">Uses the university-sourced portfolio data. Please confirm details before submission.</p>
+<label class="control-label" for="cvSource">CV information</label><select class="field" id="cvSource"><option value="portfolio">Dr. Safia Mirza — updated CV (Dec 2026)</option></select><p class="caption-muted" id="cvSourceHint">Uses the latest supplied CV. Customize the document before export.</p>
 <label class="control-label" for="cvTemplate">Choose a CV template</label><select class="field" id="cvTemplate"><option value="academic">Academic Classic</option><option value="research">Research Scholar</option><option value="leadership">Academic Leadership</option><option value="professional">Modern Professional</option><option value="ats">ATS Minimal</option></select><p class="caption-muted" id="cvTemplatePurpose" aria-live="polite"></p>
 <label class="control-label" for="cvFormat">Document format</label>
 <select class="field" id="cvFormat"><option value="academic">Academic CV (full)</option><option value="resume">Résumé (concise)</option></select>
@@ -81,6 +83,11 @@
 <select class="field" id="cvMarital"><option value="">Not included</option><option value="Married">Married</option><option value="Unmarried">Unmarried</option><option value="Prefer not to disclose">Prefer not to disclose</option></select>
 <label class="cv-check cv-status-check"><input id="cvIncludeMarital" type="checkbox"><span>Include marital status in document</span></label>
 <p class="caption-muted">Use marital status only where requested or appropriate, with the professor's approval.</p>
+<label for="cvPersonalEmail" class="control-label">Additional email (optional)</label><input id="cvPersonalEmail" class="field" type="email" maxlength="120" autocomplete="off" placeholder="Enter privately, if required">
+<label for="cvNationality" class="control-label">Nationality (optional)</label><input id="cvNationality" class="field" type="text" maxlength="60" autocomplete="off" placeholder="Enter privately, if required">
+<label for="cvGender" class="control-label">Gender (optional)</label><input id="cvGender" class="field" type="text" maxlength="60" autocomplete="off" placeholder="Enter privately, if required">
+<label for="cvParent" class="control-label">Parent's name (optional)</label><input id="cvParent" class="field" type="text" maxlength="120" autocomplete="off" placeholder="Enter privately, if required">
+<label for="cvSpouse" class="control-label">Spouse's name (optional)</label><input id="cvSpouse" class="field" type="text" maxlength="120" autocomplete="off" placeholder="Enter privately, if required">
 </details>
 <label class="control-label" for="cvTarget">Target role (optional)</label><input id="cvTarget" class="field" type="text" maxlength="120" placeholder="e.g. Professor of Mathematics">
 <label class="control-label" for="cvSummary">Profile summary</label><textarea class="field" id="cvSummary" rows="5" maxlength="1800" placeholder="Customize your summary for this application"></textarea>
@@ -92,19 +99,19 @@
 </aside>
 <div class="cv-preview-wrap">
 <div class="cv-preview-bar"><span>Document preview</span><span id="cvPreviewType">Academic CV · A4</span></div>
-<div class="cv-draft-note" id="cvDraftNote"><span aria-hidden="true">!</span><span><strong>Draft only.</strong> Please review the university-sourced academic details before using an exported document for an application.</span></div>
+<div class="cv-draft-note" id="cvDraftNote"><span aria-hidden="true">!</span><span><strong>Draft only.</strong> Please review the updated academic details before using an exported document for an application.</span></div>
 <article class="cv-paper" id="cvPaper" aria-label="CV document preview"></article>
 </div></div></div></section>
 <section class="section" id="contact"><div class="wrap"><div class="section-top reveal"><div><div class="eyebrow">Contact</div><h2>Academic enquiries</h2></div><p>For research collaboration, graduate supervision and academic consultation.</p></div><div class="contact-card reveal"><div><h3>Office & contact</h3><div class="contact-details"><div><b>University</b><span data-profile="university">Bahauddin Zakariya University, Multan</span></div><div><b>Department</b><span data-profile="department">Center for Advanced Studies in Pure and Applied Mathematics (CASPAM)</span></div><div><b>Official email</b><a href="mailto:safiamirza@bzu.edu.pk" data-profile="email">safiamirza@bzu.edu.pk</a></div><div><b>Office telephone</b><a href="tel:+92619210071">+92 61 9210071, ext. 2106</a></div><div><b>Office</b><span data-profile="office">CASPAM, Bahauddin Zakariya University, Multan</span></div></div></div><div><h3>Academic profiles</h3><p>Official university records and academic resources.</p><div class="profile-links" id="profileLinks"></div></div></div></div></section>
 </main>
-<footer><div class="wrap"><div><div class="footer-name" data-profile="displayName">Dr. Safia Mirza</div><div>Independent academic portfolio · based on <a href="https://profiles.bzu.edu.pk/safiamirza" target="_blank" rel="noopener noreferrer">BZU faculty profile</a> and <a href="https://profiles.bzu.edu.pk/uploads/pdf/507-dr_safia_mirzacv25_april.pdf" target="_blank" rel="noopener noreferrer">university-hosted CV</a> · review pending</div></div><a href="#home">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><div><div class="footer-name" data-profile="displayName">Dr. Safia Mirza</div><div>Independent academic portfolio · based on <a href="https://profiles.bzu.edu.pk/safiamirza" target="_blank" rel="noopener noreferrer">BZU faculty profile</a> and the updated supplied CV (December 2026)</div></div><a href="#home">Back to top ↑</a></div></footer>
 <dialog class="modal" id="modal"><button class="modal-close" id="closeModal" aria-label="Close dialog">×</button><div id="modalContent"></div></dialog>
 <script src="cv-font-regular.js"></script>
 <script src="cv-font-bold.js"></script>
 <script src="cv-pdf.js"></script>
 <script>
 /* Faculty details: official BZU records. Review with the professor before wider publication. */
-// Professional information sourced from the official BZU profile and university-hosted CV.
+// Professional information sourced from the updated supplied CV, December 2026.
 const content={
  "profile": {
   "isDraft": false,
@@ -120,47 +127,43 @@ const content={
   "department": "Center for Advanced Studies in Pure and Applied Mathematics (CASPAM)",
   "email": "safiamirza@bzu.edu.pk",
   "office": "CASPAM, Bahauddin Zakariya University, Multan",
-  "summary": "Mathematics educator and researcher with over two decades of university teaching experience, specializing in differential equations, dynamical systems, time scale theory and mathematical applications. Experienced in undergraduate and postgraduate education, research supervision and academic service.",
-  "biography": "Dr. Safia Mirza earned her Ph.D. in Mathematics from Bahauddin Zakariya University in 2020. She began her university teaching career in 2005 at Federal Urdu University of Arts, Sciences and Technology, Karachi, and joined BZU in 2008. She has served as Assistant Professor at CASPAM since October 2021.",
-  "teachingPhilosophy": "Her documented academic work includes teaching mathematics through the M.Sc. level, supervising undergraduate and M.Phil. research, and contributing to faculty development and student support.",
-  "philosophyQuote": "Differential equations, dynamic systems and the mathematics of continuous and discrete time.",
+  "summary": "Mathematics researcher and university educator with more than 20 years of academic experience. Her core research focuses on differential equations, dynamical systems and time scale theory, with interdisciplinary applications and mathematical methods for science and engineering.",
+  "biography": "Dr. Safia Mirza earned her Ph.D. in Mathematics from Bahauddin Zakariya University in 2020. She began her university teaching career at Federal Urdu University of Arts, Sciences and Technology, Karachi, in February 2005 and joined BZU in January 2008. She has served as Assistant Professor of Mathematics at CASPAM since 28 October 2021.",
+  "teachingPhilosophy": "Her updated CV records approximately 70 completed M.Sc./BS projects, nine completed M.Phil. theses and seven ongoing M.Phil. theses. Her academic service includes student advising, discipline, talent development and the regional mathematics olympiad.",
+  "philosophyQuote": "Connecting differential equations, dynamic systems and time scale theory with interdisciplinary research, science and engineering.",
   "skills": [
    "Mathematical analysis",
    "Differential and integral equations",
-   "Dynamical systems",
+   "Dynamical systems and stability",
    "Time scale theory",
-   "Fluid mechanics",
    "Mathematical modeling",
    "University teaching",
-   "Research supervision"
+   "Research supervision",
+   "Academic administration"
   ],
   "languages": [],
   "stats": [
    {
-    "label": "Years of university teaching",
+    "label": "Years of university experience",
     "value": "20+"
    },
    {
-    "label": "Journal articles",
-    "value": "9"
+    "label": "Published research works",
+    "value": "11"
    },
    {
-    "label": "Supervision records",
-    "value": "27"
+    "label": "Completed BS / M.Sc. projects",
+    "value": "~70"
    },
    {
-    "label": "Research projects",
-    "value": "1"
+    "label": "Completed / ongoing M.Phil. theses",
+    "value": "9 / 7"
    }
   ],
   "links": [
    {
     "name": "Official BZU faculty profile",
     "url": "https://profiles.bzu.edu.pk/safiamirza"
-   },
-   {
-    "name": "University-hosted CV (PDF)",
-    "url": "https://profiles.bzu.edu.pk/uploads/pdf/507-dr_safia_mirzacv25_april.pdf"
    },
    {
     "name": "Student recommendation portal",
@@ -171,11 +174,29 @@ const content={
  "timeline": [
   {
    "kind": "education",
+   "year": "1992",
+   "title": "Matric (Science Group)",
+   "degree": "Matric (Science Group)",
+   "institution": "Government Islamia Girls High School, BISE Multan",
+   "field": "Science",
+   "school": true
+  },
+  {
+   "kind": "education",
+   "year": "1995",
+   "title": "F.Sc. (Pre-Engineering)",
+   "degree": "F.Sc. (Pre-Engineering)",
+   "institution": "Government Degree College for Women, BISE Multan",
+   "field": "Pre-engineering",
+   "school": true
+  },
+  {
+   "kind": "education",
    "year": "1998",
    "title": "B.Sc.",
    "degree": "B.Sc.",
-   "institution": "Government Degree College for Women, Multan",
-   "field": "Mathematics A & B, Statistics · First division"
+   "institution": "Government Degree College for Women, Multan (BZU)",
+   "field": "Mathematics A & B, Statistics"
   },
   {
    "kind": "education",
@@ -183,7 +204,7 @@ const content={
    "title": "M.Sc. Applied Mathematics",
    "degree": "M.Sc. Applied Mathematics",
    "institution": "Bahauddin Zakariya University, Multan",
-   "field": "First division · 3rd position"
+   "field": "3rd position holder"
   },
   {
    "kind": "education",
@@ -191,21 +212,21 @@ const content={
    "title": "M.Phil. Mathematics",
    "degree": "M.Phil. Mathematics",
    "institution": "Bahauddin Zakariya University, Multan",
-   "field": "First division · 2nd position"
+   "field": "2nd position holder"
   },
   {
    "kind": "appointment",
-   "year": "2005–2008",
+   "year": "12 Feb 2005 – 18 Jan 2008",
    "title": "Lecturer",
    "institution": "Federal Urdu University of Arts, Sciences and Technology, Karachi",
    "desc": "Department of Mathematical Sciences"
   },
   {
    "kind": "appointment",
-   "year": "2008–2021",
+   "year": "21 Jan 2008 – 28 Oct 2021",
    "title": "Lecturer in Mathematics",
    "institution": "Bahauddin Zakariya University, Multan",
-   "desc": "University teaching in mathematics"
+   "desc": "Department of Mathematics"
   },
   {
    "kind": "education",
@@ -217,446 +238,332 @@ const content={
   },
   {
    "kind": "appointment",
-   "year": "2021–present",
+   "year": "28 Oct 2021 – present",
    "title": "Assistant Professor of Mathematics",
    "institution": "Bahauddin Zakariya University, Multan",
-   "desc": "CASPAM · appointed October 2021"
+   "desc": "CASPAM · Department of Mathematics"
   }
  ],
  "research": [
   {
    "symbol": "∂",
    "title": "Differential and integral equations",
-   "desc": "Mathematical methods for differential and integral equations and their applications.",
-   "detail": "Her listed publications include stability and asymptotic behavior of Volterra integro-dynamic systems."
+   "desc": "Core mathematical research on differential equations and their applications.",
+   "detail": "Published work includes stability and asymptotic behavior of Volterra integro-dynamic systems."
   },
   {
    "symbol": "𝑇",
    "title": "Time scale theory",
-   "desc": "Analysis on time scales, connecting discrete and continuous mathematics.",
-   "detail": "Her publication and supervision records cover dynamic equations, delta and nabla calculus, and probability on time scales."
+   "desc": "Mathematical analysis combining discrete and continuous time.",
+   "detail": "Research includes impulsive adjoint dynamic systems on time scales."
   },
   {
    "symbol": "∇",
-   "title": "Dynamical systems and control",
-   "desc": "Qualitative analysis of dynamic systems, including stability, controllability and observability.",
-   "detail": "Her research includes impulsive dynamic systems and adjoint systems on time scales."
+   "title": "Dynamical systems",
+   "desc": "Controllability, observability, stability and bifurcation analysis.",
+   "detail": "Published studies address impulsive dynamic systems; submitted research proposals explore mathematical and machine learning approaches to nonlinear dynamics."
   },
   {
    "symbol": "≈",
-   "title": "Fluid mechanics",
-   "desc": "Mathematical investigation of fluid motion and applied models.",
-   "detail": "Documented research and supervision include flow modeling, nanofluid applications and mathematical analysis of blood flow."
+   "title": "Mathematics for science & engineering",
+   "desc": "Interdisciplinary mathematical methods and modeling for scientific and engineering problems.",
+   "detail": "Recent published studies include Casson nanofluid heat transfer and neural-network-based blood flow modeling. Her research statement describes an interest in developing a mathematical methods research venture."
   }
  ],
  "publications": [
   {
    "year": "2026",
-   "type": "Journal article",
+   "title": "Advanced Thermal Analysis of Casson Nanofluid Flow in Rotating Disk Systems for Enhanced Heat Transfer in Industrial Applications",
+   "authors": "Madeeha Tahir, Safia Mirza, Muhammad Abid, Umer Farooq, Rabia Younas and Muhammad Imran",
+   "journal": "Open Journal of Mathematical Sciences, 10, 1571–1587",
+   "topic": "Fluid mechanics & heat transfer",
+   "type": "Journal article"
+  },
+  {
+   "year": "2026",
    "title": "Neural network-based advanced study of infused-nanoparticles blood flow through stenosed arteries",
-   "authors": "Muhammad Zeshan, Kashif Ali, Shahzad Ahmad, Huma Gull, Muhammad Jawad, Hina Bashir, Safia Mirza, Bisma Imran, Tadesse Walelign",
-   "journal": "Discover Applied Sciences 8(11)",
-   "topic": "Fluid mechanics"
+   "authors": "Muhammad Zeshan, Kashif Ali, Shahzad Ahmad, Huma Gull, Muhammad Jawad, Hina Bashir, Safia Mirza, Bisma Imran and Tadesse Walelign",
+   "journal": "Discover Applied Science, 8:1253",
+   "topic": "Fluid mechanics & machine learning",
+   "type": "Journal article"
   },
   {
    "year": "2021",
-   "type": "Journal article",
-   "title": "Some new results on controllability and observability for impulsive dynamic systems",
-   "authors": "Safia Mirza, Awais Younus, Asif Mansoor",
-   "journal": "Jordan Journal of Mathematics and Statistics 14(1), 43–72",
-   "topic": "Dynamical systems"
+   "title": "Some New Results on Controllability and Observability for Impulsive Dynamic System",
+   "authors": "Safia Mirza, Awais Younus and Asif Mansoor",
+   "journal": "Jordan Journal of Mathematics & Statistics, 14(1), 43–72",
+   "topic": "Dynamical systems",
+   "type": "Journal article"
   },
   {
    "year": "2021",
-   "type": "Journal article",
-   "title": "Stochastic impact analysis of Covid-19 on Karachi stock exchange",
-   "authors": "Syeda Maria Shah, Asif Mansoor, Talat Sharafat Rehmani, Safia Mirza",
-   "journal": "International Journal of Economics and Management Engineering 15(2), 241–245",
-   "topic": "Stochastic analysis"
+   "title": "Stochastic Impact Analysis of Covid-19 on Karachi Stock Exchange",
+   "authors": "Syeda Maria Ali Shah, Asif Mansoor, Talat Sharafat Rehmani and Safia Mirza",
+   "journal": "International Journal of Economics and Management Engineering, 15(2)",
+   "topic": "Stochastic analysis",
+   "type": "Journal article"
   },
   {
    "year": "2020",
-   "type": "Journal article",
-   "title": "Constraint cycles in quadratic framework with their properties",
-   "authors": "S. Mirza, A. Mansoor, T. S. Rehman, S. Bhatti",
-   "journal": "Sindh University Research Journal 52(4), 375–380",
-   "topic": "Quadratic systems"
+   "title": "Constraint Cycle in Quadratic Framework with their Properties",
+   "authors": "S. Mirza, A. Mansoor, T. S. Rehmani, S. Bhatti",
+   "journal": "Sindh University Research Journal (Science Series), 52(4), 375–380",
+   "topic": "Quadratic systems",
+   "type": "Journal article"
   },
   {
    "year": "2020",
-   "type": "Journal article",
-   "title": "Controllability and observability of linear impulsive adjoint dynamic system on time scale",
-   "authors": "Nusrat Yasmin, Safia Mirza, Awais Younus, Asif Mansoor",
-   "journal": "Tamkang Journal of Mathematics 51(3), 201–217",
-   "topic": "Time scale theory"
+   "title": "Controllability and Observability of Linear Impulsive Adjoint Dynamic System on Time scale",
+   "authors": "Nusrat Yasmin, Safia Mirza, Awais Younus and Asif Mansure",
+   "journal": "Tamkang Journal of Mathematics, 51(3), 201–217",
+   "topic": "Time scale theory",
+   "type": "Journal article"
   },
   {
    "year": "2017",
-   "type": "Journal article",
-   "title": "Stability criteria for nonlinear Volterra integro-dynamic systems",
-   "authors": "Awais Younus, Donal O Regan, Nusrat Yasmin, Safia Mirza",
-   "journal": "Applied Mathematics & Information Sciences 11(5)",
-   "topic": "Integral equations"
+   "title": "Stability Criteria for Nonlinear Volterra Integrodynamic Systems",
+   "authors": "Awais Younus, Donal O Regan, Nusrat Yasmin and Safia Mirza",
+   "journal": "Applied Mathematics & Information Sciences, 11(5), 1–9",
+   "topic": "Integral equations",
+   "type": "Journal article"
   },
   {
    "year": "2015",
-   "type": "Journal article",
-   "title": "Stability criteria for Volterra integrodynamic system",
-   "authors": "Nusrat Yasmin, Awais Younus, Usman Ali, Safia Mirza",
-   "journal": "Advances in Mathematical Physics, Article 365328",
-   "topic": "Integral equations"
+   "title": "Stability Criteria for Volterra Integrodynamic System",
+   "authors": "Nusrat Yasmin, Awais Younus, Usman Ali and Safia Mirza",
+   "journal": "Advances in Mathematical Physics, Article ID 365328, 11 pages",
+   "topic": "Integral equations",
+   "type": "Journal article"
   },
   {
    "year": "2015",
-   "type": "Journal article",
-   "title": "Asymptotic properties for Volterra integro-dynamic systems",
-   "authors": "Safia Mirza, Donal O Regan, Nusrat Yasmin, Awais Younus",
-   "journal": "Electronic Journal of Qualitative Theory of Differential Equations 2015(7), 1–14",
-   "topic": "Dynamical systems"
-  },
-  {
-   "year": "2007",
-   "type": "Journal article",
-   "title": "Waste disposal and stream flow quantity and quality of Lyari river",
-   "authors": "Asif Mansoor, Safia Mirza",
-   "journal": "Indus Journal of Management and Social Sciences 1(1), 70–82",
-   "topic": "Applied mathematics"
-  },
-  {
-   "year": "2016",
-   "type": "Conference presentation",
-   "title": "Controllability and observability for the impulsive adjoint dynamic systems",
-   "authors": "Safia Mirza (presenter)",
-   "journal": "CASM International Conference on Differential Equations & Applications, Lahore",
-   "topic": "Dynamical systems"
+   "title": "Asymptotic Properties for Volterra Integro-dynamic Systems",
+   "authors": "Safia Mirza, Donal O Regan, Nusrat Yasmin and Awais Younus",
+   "journal": "Electronic Journal of Qualitative Theory of Differential Equations, No. 7, 1–14",
+   "topic": "Dynamical systems",
+   "type": "Journal article"
   },
   {
    "year": "2008",
-   "type": "Conference presentation",
-   "title": "Limit Cycles & some properties of Quadratic Systems",
-   "authors": "Safia Mirza (presenter)",
-   "journal": "2nd International Conference on Mathematics and its Applications in Information Technology, LUMS, Lahore",
-   "topic": "Quadratic systems"
+   "title": "Quantitative Study of Lyari Waterways",
+   "authors": "Asif Mansoor, Rana Khalid Naeem and Safia Mirza",
+   "journal": "2nd International Conference on Built Environment in Developing Countries (ICBEDC 2008), 2272–2279",
+   "topic": "Applied mathematics",
+   "type": "Conference paper"
+  },
+  {
+   "year": "2007",
+   "title": "Waste disposal and stream flow quantity and quality of Lyari river",
+   "authors": "Asif Mansoor and Safia Mirza",
+   "journal": "Indus Journal of Management & Social Sciences, 1(1), Spring, 70–82",
+   "topic": "Applied mathematics",
+   "type": "Journal article"
   }
  ],
  "courses": {
   "BS": [
    {
     "symbol": "∫",
-    "title": "Undergraduate mathematics",
-    "desc": "University-level mathematics teaching and undergraduate research mentorship; individual course assignments are not listed in the official CV."
+    "title": "Undergraduate mathematics & project supervision",
+    "desc": "BS and M.Sc. project supervision forms part of her academic experience."
    }
   ],
   "MSc": [
    {
     "symbol": "∇",
-    "title": "Postgraduate mathematics",
-    "desc": "Teaching experience through the M.Sc. level, as stated in her university-hosted CV."
+    "title": "M.Sc. mathematics & project supervision",
+    "desc": "Approximately 70 completed projects across M.Sc. and BS combined; the CV reports no separate count."
    }
   ],
   "MPhil": [
    {
     "symbol": "𝑇",
-    "title": "M.Phil. research mentorship",
-    "desc": "Documented completed research in time scale theory, probability, dynamic equations and applied mathematics."
+    "title": "M.Phil. thesis supervision",
+    "desc": "Nine completed and seven ongoing M.Phil. theses, as reported in her updated CV."
    }
   ]
  },
- "students": [
-  {
-   "level": "BS",
-   "topic": "Population Dynamics and Financial Decision Making",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "BS",
-   "topic": "Rate of Inflation using Time Series Analysis",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "BS",
-   "topic": "Demand Forecasting and Inventory Optimization",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "BS",
-   "topic": "Credit Card Fraud Detection using Machine Learning",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "BS",
-   "topic": "Inventory Management for Retail Business",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Some Results of Probability on Time Scale",
-   "status": "Completed",
-   "year": "2026"
-  },
-  {
-   "level": "BS",
-   "topic": "Smart Traffic Scheduling using Mathematical Models",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "BS",
-   "topic": "Study of Fluid Flow in Pipelines to Reduce Energy Loss",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "BS",
-   "topic": "Ultimate Guide to Budgeting and Financial Planning",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "BS",
-   "topic": "Applications of Mathematics for solving Industrial Problems",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Multi-Class Disease Classification using Deep Learning Model",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "A Study of Probability and Distribution on Time Scale Theory with Some Applications",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Some New Qualitative Results of Integro-Differential Equations on Time Scale Theory",
-   "status": "Completed",
-   "year": "2025"
-  },
-  {
-   "level": "BS",
-   "topic": "Analysis of Linear Programing Problems",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Mathematical Analysis of PKI in Cybersecurity",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Mathematical Modeling of Substance Abuse by Commercial Drivers",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Mathematical Model for Competitive Hunter",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Enhancing Operations in Business and Industry",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Weather Forecasting by using Navier Stokes Equations",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Regression Analysis for Sustainable Financial Risk Prediction",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "BS",
-   "topic": "Analysis of SIRS Model for Dengue Fever Transmission",
-   "status": "Completed",
-   "year": "2024"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "New Approaches of Integral Equations on Time Scale",
-   "status": "Completed",
-   "year": "2023"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Integral Equations with Nabla Derivative on Time Scale",
-   "status": "Completed",
-   "year": "2023"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Delta and Nabla Differential Calculus for Matrix-Valued Function",
-   "status": "Completed",
-   "year": "2023"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Some New Results on Nabla Dynamic Equations",
-   "status": "Completed",
-   "year": "2023"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "MHD 3D Dissipating Flow of Eyring Powell Nanofluid past a Non-linear Stretching Sheet",
-   "status": "Completed",
-   "year": "2022"
-  },
-  {
-   "level": "M.Phil.",
-   "topic": "Stability Analysis of Autonomous Equations on Time Scale",
-   "status": "Completed",
-   "year": "2021"
-  }
- ],
  "academic": [
   {
-   "title": "Awards & honors",
+   "title": "Distinctions & achievements",
    "items": [
     [
-     "M.Phil. Mathematics — 2nd position",
-     "BZU · 2005 · First division"
+     "Certificate of Merit — M.Phil. Mathematics, 2nd position",
+     "Bahauddin Zakariya University · 2005"
     ],
     [
-     "M.Sc. Applied Mathematics — 3rd position",
-     "BZU · 2000 · First division"
+     "Certificate of Merit — M.Sc. Applied Mathematics, 3rd position",
+     "Bahauddin Zakariya University · 2000"
     ]
    ]
   },
   {
-   "title": "Research projects & grants",
+   "title": "Research project (Ph.D. scholar)",
    "items": [
     [
      "Controllability and observability of linear impulsive adjoint dynamic system on time scale",
-     "Team member · completed · June 2015–June 2016 · BZU Directorate of Research / HEC project listing"
+     "Awarded · Directorate of Research, Bahauddin Zakariya University · 9 Jun 2015 – 8 Jun 2016"
     ]
    ]
   },
   {
-   "title": "Academic service",
+   "title": "Submitted research proposals",
    "items": [
     [
-     "Deputy Director, Student’s Advisor (Female)",
-     "Role recorded from April 2019"
+     "A Hybrid Mathematical and Machine Learning Framework for Prediction and Stability Analysis of Nonlinear Dynamical Systems",
+     "HEC — National Research Programme for Universities (NRPU) · Submitted"
     ],
     [
-     "Joint Secretary, interim CASPAM Alumni Association",
-     "Role recorded from June 2023"
-    ],
-    [
-     "Departmental Discipline Committee",
-     "Membership recorded from September 2022"
-    ],
-    [
-     "Talent Grooming Committee",
-     "Membership recorded from September 2022"
-    ],
-    [
-     "Mathematics Regional Student Olympiad technical committee",
-     "2014–2019, 2022, 2024, 2025"
+     "An Integrated Mathematical and Machine Learning Approach for Bifurcation Analysis and Stability Prediction in Nonlinear Dynamical Systems",
+     "Pakistan Science Foundation (PSF) · Submitted"
     ]
    ]
   },
   {
-   "title": "Professional membership",
+   "title": "Academic administration",
    "items": [
     [
-     "National Mathematical Society of Pakistan",
-     "Membership recorded in university-hosted CV"
+     "Deputy Director Student’s Advisor (Female)",
+     "Since 29 Apr 2019"
+    ],
+    [
+     "Joint Secretary, Interim CASPAM Alumni Association",
+     "Since 2 Jun 2023"
+    ],
+    [
+     "Member, Departmental Discipline Committee",
+     "Since 12 Sep 2022"
+    ],
+    [
+     "Member, Talent Grooming Committee",
+     "Since 7 Sep 2022"
+    ],
+    [
+     "Member, Mathematics Regional Students Olympiad Technical Committee",
+     "CASPAM"
     ]
    ]
   },
   {
-   "title": "Workshops & professional development",
+   "title": "Professional qualifications & training",
    "items": [
     [
-     "IEEE manuscript preparation",
-     "29 September 2026"
+     "National Women Guards",
+     "Certificate of Service"
     ],
     [
-     "Wiley / HEC open-access research visibility",
-     "28 September 2026"
+     "Civil Defence Basic General Training",
+     "Professional training"
+    ]
+   ]
+  },
+  {
+   "title": "Conferences, workshops & training",
+   "layout": "wide",
+   "items": [
+    [
+     "3rd International Conference on Mathematics for a Sustainable Future",
+     "The Women University, Multan · 4–5 Dec 2026"
     ],
     [
-     "IEEE Xplore for teaching",
-     "18 August 2026"
+     "Ensuring Academic Integrity in the Age of AI",
+     "COMPILATIO · webinar · 3 Dec 2026"
     ],
     [
-     "Academic integrity and plagiarism in the AI era",
-     "APAC–Compilatio · 6 June 2026"
+     "How AI is Impacting Science Careers",
+     "Nature Careers (Springer) · webinar · 2 Dec 2026"
     ],
     [
-     "IEEE Xplore research resource discovery",
-     "14 July 2026"
+     "Preparing Your Research for Publishing: An IEEE Perspective",
+     "IEEE · training · 29 Sep 2026"
     ],
     [
-     "Level 1 training, Cohort III",
-     "ORIC, BZU · 11–13 November 2025"
+     "Publishing Open with Wiley and Increasing Research Visibility — HEC",
+     "Wiley Customer Education · author workshop · 28 Sep 2026"
     ],
     [
-     "IEEE open-access publishing",
-     "2 September 2025"
+     "Integrating IEEE Xplore Resources into Your Teaching",
+     "IEEE · training · 18 Aug 2026"
     ],
     [
-     "IEEE Xplore in teaching",
-     "4 September 2025"
+     "Power User in Locating Technical Resources: IEEE Xplore Digital Library",
+     "IEEE · training · 14 Jul 2026"
     ],
     [
-     "Generative AI in higher education",
-     "CASPAM · 17 November 2025"
+     "Strengthening Academic Integrity and Plagiarism Prevention in the Age of AI",
+     "COMPILATIO · training · 6 Jul 2026"
     ],
     [
-     "IEEE Xplore literature review",
-     "10 November 2025"
+     "From Lab to Literature: Publishing High-Quality Engineering Research",
+     "Elsevier · 18 Nov 2025"
     ],
     [
-     "Mathematics and sustainable development in Industry 5.0",
-     "CASPAM · 20 December 2024"
+     "Generative AI for Higher Education and Research",
+     "CASPAM, BZU · international capacity-building workshop · 17 Nov 2025"
     ],
     [
-     "Emotional and social intelligence",
-     "CASPAM · seminar trainer · 14 November 2024"
+     "Level 1 Training Program, Cohort III",
+     "ORIC, BZU · 11–13 Nov 2025"
     ],
     [
-     "Outcome-based education",
-     "10–12 October 2024"
+     "Literature Review with IEEE Xplore Digital Library",
+     "IEEE · training · 10 Nov 2025"
     ],
     [
-     "IEEE technical research resources",
-     "18 May 2022"
+     "Tips and Best Practices to Get Published from IEEE Editor",
+     "IEEE · symposium · 15 Oct 2025"
     ],
     [
-     "Data science and cryptography",
-     "Women University Multan · 21 November 2019"
+     "Incorporating IEEE Xplore Resources into Your Teaching",
+     "IEEE · training · 4 Sep 2025"
     ],
     [
-     "Turbulence modeling and simulation",
-     "CASPAM · 19–20 December 2018"
+     "Publishing in Open Access with IEEE Journals",
+     "IEEE · training · 2 Sep 2025"
     ],
     [
-     "Dynamic teaching skills",
-     "ORIC, BZU · 28 March 2018"
+     "Mathematical Trends and Sustainable Development for Industry 5.0",
+     "CASPAM, BZU · seminar · 20 Dec 2024"
     ],
     [
-     "Teaching undergraduate mathematics",
-     "CASPAM · 28 August 2017"
+     "2nd International Conference on Mathematics for a Sustainable Future",
+     "The Women University, Multan · 18–19 Dec 2024"
+    ],
+    [
+     "Developing Emotional and Social Intelligence",
+     "CASPAM, BZU · speaker · 14 Nov 2024"
+    ],
+    [
+     "Outcome-Based Education",
+     "CASPAM, BZU · online capacity-building training · 10–12 Oct 2024"
+    ],
+    [
+     "1st International Conference on Mathematics for a Sustainable Future",
+     "The Women University, Multan · certificate of participation · 12 Dec 2022"
+    ],
+    [
+     "Emerging Trends of Data Science and Cryptography",
+     "The Women University, Multan · seminar · 21 Nov 2019"
+    ],
+    [
+     "Dynamic Teaching Skills",
+     "ORIC, BZU · training · 28 Mar 2018"
+    ],
+    [
+     "CASPAM International Conference on Mathematics & Applications",
+     "CASPAM, BZU · 6–7 Nov 2017"
+    ],
+    [
+     "Teaching Undergraduate Mathematics",
+     "CASPAM, BZU · workshop · 28 Aug 2017"
+    ],
+    [
+     "Controllability and observability for the impulsive adjoint dynamic systems",
+     "CASM International Conference on Differential Equations & Applications, LUMS, Lahore · oral presentation · 26–28 May 2016"
+    ],
+    [
+     "Limit Cycles & some properties of Quadratic Systems",
+     "LUMS 2nd International Conference on Mathematics and its Applications in Information Technology, Lahore · oral presentation · 9–12 Mar 2008"
     ]
    ]
   }
@@ -664,9 +571,9 @@ const content={
  "resources": [
   {
    "label": "CV",
-   "title": "University-hosted academic CV",
-   "desc": "Original curriculum vitae published by BZU.",
-   "url": "https://profiles.bzu.edu.pk/uploads/pdf/507-dr_safia_mirzacv25_april.pdf"
+   "title": "Generate an updated curriculum vitae",
+   "desc": "Build a customizable CV or résumé using the latest faculty-supplied professional details.",
+   "url": "#cv"
   },
   {
    "label": "WEB",
@@ -680,6 +587,44 @@ const content={
    "desc": "Official faculty recommendation request page.",
    "url": "https://profiles.bzu.edu.pk/recommend.php?to=safia-mirza"
   }
+ ],
+ "submittedManuscripts": 4,
+ "supervision": [
+  {
+   "level": "BS / M.Sc.",
+   "status": "Completed",
+   "count": 70,
+   "approximate": true,
+   "label": "Projects completed"
+  },
+  {
+   "level": "M.Phil.",
+   "status": "Completed",
+   "count": 9,
+   "approximate": false,
+   "label": "Theses completed"
+  },
+  {
+   "level": "M.Phil.",
+   "status": "Ongoing",
+   "count": 7,
+   "approximate": false,
+   "label": "Theses ongoing"
+  }
+ ],
+ "references": [
+  [
+   "Prof. Dr. Imran Javaid",
+   "Director, CASPAM, Bahauddin Zakariya University, Multan"
+  ],
+  [
+   "Dr. Asif Mansoor",
+   "Registrar, NUST-PNEC, Karachi"
+  ],
+  [
+   "Prof. Dr. Khalid Saifullah Syed",
+   "CASPAM, Bahauddin Zakariya University, Multan"
+  ]
  ]
 };
 
@@ -691,12 +636,17 @@ $("researchGrid").innerHTML=content.research.map((x,i)=>`<article class="researc
 const modal=$("modal");function showModal(html){$("modalContent").innerHTML=html;modal.showModal();$("closeModal").focus()}$("closeModal").onclick=()=>modal.close();modal.addEventListener("click",e=>{if(e.target===modal)modal.close()});
 $("researchGrid").addEventListener("click",e=>{let b=e.target.closest("[data-research]");if(!b)return;let x=content.research[+b.dataset.research];showModal(`<div class="eyebrow">Research interest</div><h2>${esc(x.title)}</h2><p>${esc(x.desc)}</p><p>${esc(x.detail)}</p>`)});
 [...new Set(content.publications.map(x=>x.year))].sort((a,b)=>b-a).forEach(y=>{let o=document.createElement("option");o.value=y;o.textContent=y;$("pubYear").append(o)});
-function publications(){const q=$("pubSearch").value.trim().toLowerCase(),yr=$("pubYear").value,t=$("pubType").value;let list=content.publications.filter(x=>(yr==="all"||yr===x.year)&&(t==="all"||t===x.type)&&Object.values(x).join(" ").toLowerCase().includes(q)).sort((a,b)=>Number(b.year)-Number(a.year));$("pubCount").textContent=list.length+" "+(list.length===1?"record":"records");$("pubList").innerHTML=list.length?list.map(x=>`<article class="publication"><div class="pub-year">${esc(x.year)}</div><div><h3>${esc(x.title)}</h3><p>${esc(x.authors)} · ${esc(x.journal)}</p><div class="pub-detail"><span class="tag">${esc(x.type)}</span><span class="tag">${esc(x.topic)}</span></div></div><div class="pub-end"><a href="https://profiles.bzu.edu.pk/safiamirza" target="_blank" rel="noopener noreferrer">BZU record ↗</a></div></article>`).join(""):"<div class='empty'>No publications match your search.</div>"}
+function publications(){const q=$("pubSearch").value.trim().toLowerCase(),yr=$("pubYear").value,t=$("pubType").value;let list=content.publications.filter(x=>(yr==="all"||yr===x.year)&&(t==="all"||t===x.type)&&Object.values(x).join(" ").toLowerCase().includes(q)).sort((a,b)=>Number(b.year)-Number(a.year));$("pubCount").textContent=list.length+" "+(list.length===1?"record":"records");$("pubList").innerHTML=list.length?list.map(x=>`<article class="publication"><div class="pub-year">${esc(x.year)}</div><div><h3>${esc(x.title)}</h3><p>${esc(x.authors)} · ${esc(x.journal)}</p><div class="pub-detail"><span class="tag">${esc(x.type)}</span><span class="tag">${esc(x.topic)}</span></div></div><div class="pub-end"><span>Listed in updated CV</span></div></article>`).join(""):"<div class='empty'>No publications match your search.</div>"}
 ["pubSearch","pubYear","pubType"].forEach(id=>$(id).addEventListener(id==="pubSearch"?"input":"change",publications));$("clearFilter").onclick=()=>{$("pubSearch").value="";$("pubYear").value="all";$("pubType").value="all";publications()};publications();
 const tabs=[...$("courseTabs").querySelectorAll("button")];function displayCourses(level){tabs.forEach(t=>{const active=t.dataset.level===level;t.setAttribute("aria-selected",String(active));t.tabIndex=active?0:-1});$("courseList").setAttribute("aria-label",level+" teaching and mentorship");$("courseList").innerHTML=content.courses[level].map(x=>`<article class="course"><span class="course-symbol" aria-hidden="true">${esc(x.symbol)}</span><div><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p></div></article>`).join("")}tabs.forEach((t,i)=>{t.onclick=()=>displayCourses(t.dataset.level);t.onkeydown=e=>{let j=e.key==="ArrowRight"?(i+1)%tabs.length:e.key==="ArrowLeft"?(i+tabs.length-1)%tabs.length:e.key==="Home"?0:e.key==="End"?tabs.length-1:null;if(j!==null){e.preventDefault();displayCourses(tabs[j].dataset.level);tabs[j].focus()}}});displayCourses("BS");
-function students(){const status=$("studentStatus").value;$("supervisionGrid").innerHTML=["M.Phil.","BS"].map(level=>{let list=content.students.filter(x=>x.level===level&&(status==="all"||status===x.status));return `<article class="supervision-card"><header><h3>${level}</h3><span class="tag">${list.length} records</span></header>${list.length?list.map(x=>`<div class="student"><div><b>${esc(x.topic)}</b><p>${esc(x.year)}</p></div><span class="status">${esc(x.status)}</span></div>`).join(""):"<p>No matching records.</p>"}</article>`}).join("")}$("studentStatus").onchange=students;students();
-$("academicGrid").innerHTML=content.academic.map(x=>`<article class="subsection"><h3>${esc(x.title)}</h3>${x.items.map(i=>`<div class="credential"><b>${esc(i[0])}</b><p>${esc(i[1])}</p></div>`).join("")}</article>`).join("");
-$("resourceList").innerHTML=content.resources.map(x=>`<div class="resource-row"><div class="resource-icon" aria-hidden="true">${esc(x.label)}</div><div><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p></div><a class="button ghost" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open ↗</a></div>`).join("");
+function students(){
+ const status=$("studentStatus").value;
+ const matching=content.supervision.filter(x=>status==="all"||x.status===status);
+ $("supervisionGrid").innerHTML=matching.length?matching.map(x=>`<article class="supervision-card supervision-total"><header><h3>${esc(x.level)}</h3><span class="status">${esc(x.status)}</span></header><strong class="supervision-number">${x.approximate?"~":""}${x.count}</strong><p>${esc(x.label)}</p></article>`).join(""):"<p>No supervision totals match this status.</p>";
+}
+$("studentStatus").onchange=students;students();
+$("academicGrid").innerHTML=content.academic.map(x=>`<article class="subsection ${x.layout==="wide"?"wide-events":""}"><h3>${esc(x.title)}${x.layout==="wide"?" · "+x.items.length+" records":""}</h3><div class="credential-list">${x.items.map(i=>`<div class="credential"><b>${esc(i[0])}</b><p>${esc(i[1])}</p></div>`).join("")}</div></article>`).join("");
+$("resourceList").innerHTML=content.resources.map(x=>`<div class="resource-row"><div class="resource-icon" aria-hidden="true">${esc(x.label)}</div><div><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p></div><a class="button ghost" href="${esc(x.url)}" ${x.url.startsWith("#")?"":"target=\"_blank\" rel=\"noopener noreferrer\""}>${x.url.startsWith("#")?"Build CV →":"Open ↗"}</a></div>`).join("");
 const menu=$("menu"),nav=$("navlinks");menu.onclick=()=>{let open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Close menu":"Open menu");menu.textContent=open?"×":"☰"};nav.querySelectorAll("a").forEach(a=>a.onclick=()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Open menu");menu.textContent="☰"});
 const theme=$("theme");function setTheme(t){document.documentElement.dataset.theme=t;theme.textContent=t==="dark"?"☀":"◐";theme.setAttribute("aria-label",t==="dark"?"Switch to light theme":"Switch to dark theme");try{localStorage.setItem("academic-theme",t)}catch{}}try{let t=localStorage.getItem("academic-theme");if(t==="dark")setTheme("dark")}catch{}theme.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");if("IntersectionObserver"in window){let io=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting){x.target.classList.add("seen");io.unobserve(x.target)}}),{threshold:.08});document.querySelectorAll(".reveal").forEach(x=>io.observe(x));let nIO=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){nav.querySelectorAll("a").forEach(a=>a.classList.toggle("active",a.hash==="#"+e.target.id))}}),{rootMargin:"-20% 0px -58% 0px"});document.querySelectorAll("main section").forEach(x=>nIO.observe(x))}else document.querySelectorAll(".reveal").forEach(x=>x.classList.add("seen"));
@@ -724,7 +674,7 @@ const cvDefinitions=[
  {id:"education",label:"Education & qualifications",resume:true},
  {id:"journey",label:"Academic appointments",resume:true},
  {id:"skills",label:"Academic & technical skills",resume:true},
- {id:"languages",label:"Languages",resume:true},
+ 
  {id:"research",label:"Research interests",resume:true},
  {id:"publications",label:"Publications",resume:true},
  {id:"teaching",label:"Teaching experience",resume:true},
@@ -732,14 +682,16 @@ const cvDefinitions=[
  {id:"contributions",label:"Awards, research grants & academic service",resume:true},
  {id:"impact",label:"Academic and research impact",resume:true},
  {id:"resources",label:"Academic resources",resume:false},
- {id:"profiles",label:"Academic profile links",resume:false}
+ {id:"profiles",label:"Academic profile links",resume:false},
+ {id:"references",label:"Professional references (optional)",resume:false,optIn:true}
 ];
 const cvSource=$("cvSource"),cvTemplate=$("cvTemplate"),cvFormat=$("cvFormat"),cvTarget=$("cvTarget"),cvSummary=$("cvSummary"),cvSections=$("cvSections"),cvPaper=$("cvPaper");
 const personalFields={cvHonorific:"honorific",cvName:"name",cvDesignation:"title",cvDegree:"highestDegree",cvSpecialization:"specialization",cvLocation:"location",cvPhone:"professionalPhone"};
 const cvMarital=$("cvMarital"),cvIncludeMarital=$("cvIncludeMarital");
+const privateFields={cvPersonalEmail:"Additional email",cvNationality:"Nationality",cvGender:"Gender",cvParent:"Parent’s name",cvSpouse:"Spouse’s name"};
 let cvModel=null;
 function activeCvContent(){return content}
-function defaultCvSections(){const resume=cvFormat.value==="resume";cvSections.innerHTML=cvDefinitions.map(d=>`<label class="cv-check"><input type="checkbox" value="${d.id}" ${(!resume||d.resume)?"checked":""}> <span>${esc(d.label)}</span></label>`).join("")}
+function defaultCvSections(){const resume=cvFormat.value==="resume";cvSections.innerHTML=cvDefinitions.map(d=>`<label class="cv-check"><input type="checkbox" value="${d.id}" ${(!d.optIn&&(!resume||d.resume))?"checked":""}> <span>${esc(d.label)}</span></label>`).join("")}
 function getSelected(){return new Set([...cvSections.querySelectorAll("input:checked")].map(x=>x.value))}
 const clean=v=>String(v??"").trim();
 const isVerified=v=>{const t=clean(v);return t&&t!=="—"&&!/\[(?:.|\n)*?\]/.test(t)};
@@ -749,7 +701,7 @@ function buildCv(){
  const entry=(title,body="",detail="",url="")=>({title:clean(title),body:clean(body),detail:clean(detail),url:safeUrl(url)});
  const add=(id,heading,entries)=>{if(selected.has(id)&&entries.length)sections.push({heading,entries})};
  const targets=clean(cvTarget.value);
- const contact=[P.department,P.university,clean($("cvLocation").value),P.email,clean($("cvPhone").value),...(!resume&&P.office?[P.office]:[])].filter(Boolean);
+ const contact=[P.department,P.university,clean($("cvLocation").value),P.email,clean($("cvPersonalEmail").value),clean($("cvPhone").value),...(!resume&&P.office?[P.office]:[])].filter(Boolean);
  const fullName=[clean($("cvHonorific").value),clean($("cvName").value)].filter(Boolean).join(" ");
  const degree=clean($("cvDegree").value),specialization=clean($("cvSpecialization").value);
  const qualification=joinParts(degree?"Highest qualification: "+degree:"",specialization?"Specialization: "+specialization:"");
@@ -757,38 +709,38 @@ function buildCv(){
  if(!selected.has("profiles"))liveProfiles.slice(0,2).forEach(x=>contact.push(x.name+": "+safeUrl(x.url)));
  const summary=clean(cvSummary.value);
  add("summary","Professional profile",summary?[entry("",summary),...(!resume&&P.biography? [entry("",P.biography)]:[])]:[]);
- add("education","Education & qualifications",data.timeline.filter(x=>x.kind==="education").slice().reverse().map(x=>entry(x.degree||x.title,joinParts(x.institution,x.field),joinParts(x.year,x.thesis?"Thesis: "+x.thesis:""))));
+ add("education","Education & qualifications",data.timeline.filter(x=>x.kind==="education"&&(!resume||!x.school)).slice().reverse().map(x=>entry(x.degree||x.title,joinParts(x.institution,x.field),joinParts(x.year,x.thesis?"Thesis: "+x.thesis:""))));
  add("journey","Academic appointments",data.timeline.filter(x=>x.kind!=="education").slice().reverse().map(x=>entry(x.title,joinParts(x.institution,x.desc),x.year)));
  add("skills","Academic & technical skills",P.skills?.length?[entry("",P.skills.join(" · "))]:[]);
  add("languages","Languages",P.languages?.length?[entry("",P.languages.join(" · "))]:[]);
  add("research","Research interests",resume?[entry("",data.research.map(x=>x.title).join(" · "))]:data.research.map(x=>entry(x.title,x.desc)));
  const pubs=[...data.publications].sort((a,b)=>Number(b.year)-Number(a.year));
  add("publications",resume?"Selected publications":"Publications",(resume?pubs.slice(0,3):pubs).map(x=>entry(x.title,joinParts(x.authors,x.journal),joinParts(x.year,x.type,x.topic),x.doi||x.url||"")));
+ if(!resume)add("publications","Submitted manuscripts",[entry(String(data.submittedManuscripts)+" manuscripts submitted","Under submission; not counted as published.")]);
  const levels={BS:"Undergraduate / BS",MSc:"M.Sc.",MPhil:"M.Phil."};
  add("teaching","Teaching experience",[...Object.entries(data.courses).flatMap(([key,list])=>resume?[entry(levels[key],list.map(x=>x.title).join("; "))]:[entry(levels[key],list.map(x=>x.title+(x.desc?" — "+x.desc:"")).join("\n"))]),...(!resume&&P.teachingPhilosophy?[entry("Teaching and mentorship experience",P.teachingPhilosophy)]:[])]);
- add("supervision",resume?"Selected research supervision":"Research supervision",["M.Phil.","BS"].flatMap(level=>{
-  let list=data.students.filter(x=>x.level===level);if(!list.length)return [];
-  if(resume)return [entry(level+" supervision",list.slice(0,3).map(x=>joinParts(x.topic,x.status,x.year)).join("\n"))];
-  return list.map(x=>entry(x.topic,level,joinParts(x.status,x.year)))
- }));
+ add("supervision","Research supervision",data.supervision.map(x=>entry(x.level, (x.approximate?"Approximately ":"")+x.count+" "+x.label.toLowerCase(),x.status)));
  if(selected.has("contributions"))data.academic.forEach(group=>sections.push({heading:group.title,entries:(resume?group.items.slice(0,3):group.items).map(x=>entry(x[0],x[1]))}));
  const stats=P.stats.filter(s=>P.isDraft||isVerified(s.value));
  add("impact","Academic and research impact",stats.length?[entry("",stats.map(x=>x.label+": "+x.value).join("\n"))]:[]);
- add("resources","Academic resources",data.resources.map(x=>entry(x.title,x.desc,"",x.url)));
+ add("resources","Academic resources",data.resources.filter(x=>!x.url.startsWith("#")).map(x=>entry(x.title,x.desc,"",x.url)));
  add("profiles","Academic profiles",P.links.filter(x=>safeUrl(x.url)).map(x=>entry(x.name,safeUrl(x.url)?"":"[Profile link to be added]","",x.url)));
+ add("references","Academic references",data.references.map(x=>entry(x[0],x[1])));
  const layout=window.CV_TEMPLATES[cvTemplate.value];if(layout?.order?.length){const priority=new Map(layout.order.map((h,i)=>[h,i]));sections.sort((a,b)=>(priority.get(a.heading)??99)-(priority.get(b.heading)??99))}
- if(cvIncludeMarital.checked&&cvMarital.value&&cvMarital.value!=="Prefer not to disclose")sections.unshift({heading:"Personal details",entries:[entry("Marital status",cvMarital.value)]});
+ const personal=Object.entries(privateFields).filter(([id])=>id!=="cvPersonalEmail"&&clean($(id).value)).map(([id,label])=>entry(label,clean($(id).value)));
+ if(cvIncludeMarital.checked&&cvMarital.value&&cvMarital.value!=="Prefer not to disclose")personal.unshift(entry("Marital status",cvMarital.value));
+ if(personal.length)sections.unshift({heading:"Personal details",entries:personal});
  return {name:fullName||[P.honorific,P.name].filter(Boolean).join(" "),role:clean($("cvDesignation").value)||P.title,headline:targets,qualification,contact,kind:resume?"Professional résumé":"Academic curriculum vitae",draft:P.isDraft,sample:false,draftNotice:"Review academic details before submission.",sections};
 }
-function renderCv(){cvModel=buildCv();const m=cvModel,layout=window.CV_TEMPLATES[cvTemplate.value];cvPaper.dataset.template=cvTemplate.value;$("cvDraftNote").hidden=!m.draft;$("cvDraftNote").innerHTML='<span aria-hidden="true">!</span><span><strong>Review details.</strong> Confirm all details with the professor before using an exported document.</span>';$("cvSourceHint").textContent="Uses official BZU records. Please review before submission."; $("cvTemplatePurpose").textContent=layout.purpose;$("cvPreviewType").textContent=layout.name+" · A4";
+function renderCv(){cvModel=buildCv();const m=cvModel,layout=window.CV_TEMPLATES[cvTemplate.value];cvPaper.dataset.template=cvTemplate.value;$("cvDraftNote").hidden=!m.draft;$("cvDraftNote").innerHTML='<span aria-hidden="true">!</span><span><strong>Review details.</strong> Confirm all details with the professor before using an exported document.</span>';$("cvSourceHint").textContent="Uses the updated December 2026 CV. Review before submission."; $("cvTemplatePurpose").textContent=layout.purpose;$("cvPreviewType").textContent=layout.name+" · A4";
  cvPaper.innerHTML=`<header class="cv-doc-header"><div class="cv-doc-label">${esc(m.kind)}</div><h1 class="cv-name">${esc(m.name)}</h1><div class="cv-role">${esc(m.role)}${m.headline?" · Target: "+esc(m.headline):""}</div>${m.qualification?`<div class="cv-qualification">${esc(m.qualification)}</div>`:""}<div class="cv-contact">${m.contact.map(esc).join(" · ")}</div></header>${m.draft?`<div class="cv-paper-draft">${esc(m.draftNotice)}</div>`:""}${m.sections.map(s=>`<section class="cv-section"><h2>${esc(s.heading)}</h2>${s.entries.map(e=>`<div class="cv-entry">${e.title?`<h3>${esc(e.title)}</h3>`:""}${e.body?`<p>${esc(e.body)}</p>`:""}${e.detail?`<p class="cv-detail">${esc(e.detail)}</p>`:""}${e.url?`<p class="cv-detail"><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.url)}</a></p>`:""}</div>`).join("")}</section>`).join("")}`;
 }
-function loadCvSource(){const p=activeCvContent().profile;cvTarget.value="";cvSummary.value=p.summary;Object.entries(personalFields).forEach(([id,key])=>$(id).value=p[key]||"");cvMarital.value="";cvIncludeMarital.checked=false;renderCv()}
+function loadCvSource(){const p=activeCvContent().profile;cvTarget.value="";cvSummary.value=p.summary;Object.entries(personalFields).forEach(([id,key])=>$(id).value=p[key]||"");cvMarital.value="";cvIncludeMarital.checked=false;Object.keys(privateFields).forEach(id=>$(id).value="");renderCv()}
 function resetCv(){cvSource.value="portfolio";cvTemplate.value="academic";cvFormat.value="academic";defaultCvSections();loadCvSource()}
 cvSource.addEventListener("change",loadCvSource);
 cvTemplate.addEventListener("change",()=>{const recommended=window.CV_TEMPLATES[cvTemplate.value].recommended;if(cvFormat.value!==recommended){cvFormat.value=recommended;defaultCvSections()}renderCv()});
 cvFormat.addEventListener("change",()=>{defaultCvSections();cvIncludeMarital.checked=cvFormat.value==="resume"&&!!cvMarital.value&&cvMarital.value!=="Prefer not to disclose";renderCv()});
-Object.keys(personalFields).forEach(id=>$(id).addEventListener("input",renderCv));
+[...Object.keys(personalFields),...Object.keys(privateFields)].forEach(id=>$(id).addEventListener("input",renderCv));
 cvMarital.addEventListener("change",()=>{cvIncludeMarital.checked=!!cvMarital.value&&cvMarital.value!=="Prefer not to disclose";renderCv()});cvIncludeMarital.addEventListener("change",renderCv);
 cvTarget.addEventListener("input",renderCv);cvSummary.addEventListener("input",renderCv);cvSections.addEventListener("change",renderCv);$("cvReset").onclick=()=>{resetCv();$("cvOutputMsg").textContent="Default CV settings restored."};resetCv();
 function fileBase(){const p=activeCvContent().profile;const n=(clean($("cvName").value)||p.name).replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"");return (p.isDraft?"Draft-":"")+(n||"Academic-Profile")+"-"+(cvFormat.value==="resume"?"Resume":"Academic-CV")+"-"+cvTemplate.value}
